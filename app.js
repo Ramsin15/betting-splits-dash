@@ -226,8 +226,8 @@
     var prow = (pa || pb) ? '<div class="gps"><span>' + pa + '</span><span>' + pb + '</span></div>' : '';
     return '<div class="br"><div class="br-n">' + left + '<span class="br-l">' + label + '</span>' + right + '</div>' + bar + prow + '</div>';
   }
+  // Both books use the same bar colors: team colors for spread/moneyline, Over/Under colors for totals.
   function barColors(book, v0, v1) {
-    if (book === 'Circa') return { a: 'var(--circa)', b: 'var(--circa-2)' };
     return { a: v0.color, b: v1.color };
   }
   function colHTML(g, m, b) {
