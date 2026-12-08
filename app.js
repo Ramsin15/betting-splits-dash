@@ -9,7 +9,41 @@
     { key: 'moneyline', label: 'Moneyline', sides: ['away', 'home'] },
     { key: 'total', label: 'Total', sides: ['over', 'under'] }
   ];
-  var TEAM_COLORS = { ARI: '#c8354f', ATL: '#d12a3f', BAL: '#6b4fd3', BUF: '#2f6bd6', CAR: '#0a9bdc', CHI: '#e8581c', CIN: '#fb4f14', CLE: '#ff7a1a', DAL: '#3a7bd5', DEN: '#fb7a24', DET: '#2d9cdb', GB: '#2e9b5b', HOU: '#d6293e', IND: '#2e6fd1', JAX: '#1b9aaa', KC: '#e31837', LV: '#a5acaf', LAC: '#1b9ce0', LAR: '#3b6fd1', MIA: '#00a5b5', MIN: '#7c4fd0', NE: '#2a5aa8', NO: '#d3bc8d', NYG: '#2b5cc0', NYJ: '#1e8f5a', PHI: '#1e9a7a', PIT: '#ffb612', SF: '#d1243b', SEA: '#4caf3a', TB: '#e03a3e', TEN: '#4b92db', WSH: '#c23a55', PHX: '#e56020', UTAH: '#002b5c', ORL: '#0077c0', NY: '#f58426', LAL: '#552583', OKC: '#007ac1', SAC: '#5a2d81', BOS: '#007a33', SA: '#c4ced4', MEM: '#5d76a9', MIL: '#00471b', GS: '#1d428a', BKN: '#111111', CHA: '#1d1160', POR: '#e03a3e', TOR: '#ce1141', SJ: '#006d75', NSH: '#ffb81c', STL: '#002f87', OTT: '#c52032', MTL: '#af1e2d', EDM: '#ff4c00', WPG: '#041e42', ANA: '#f47a38', LA: '#111111', NYR: '#0038a8', NYI: '#00539b', NJ: '#ce1126', VAN: '#00843d', VGK: '#b4975a', CGY: '#c8102e', COL: '#6f263d', CBJ: '#002654', FLA: '#041e42' };
+  // Team colors per sport: [primary, secondary]. Abbreviations repeat across leagues
+  // (PHI = Eagles / 76ers / Flyers, CAR = Panthers / Hurricanes, ...), so look up by sport first.
+  // Very dark official colors are lightened (same hue) so the bars stay visible on the dark theme.
+  var TEAM_COLORS = {
+    NFL: {
+      ARI: ['#c8354f', '#ffb612'], ATL: ['#d12a3f', '#a5acaf'], BAL: ['#6b4fd3', '#d4a017'], BUF: ['#2f6bd6', '#c8102e'],
+      CAR: ['#0a9bdc', '#bfc0bf'], CHI: ['#e8581c', '#3d5a80'], CIN: ['#fb4f14', '#111111'], CLE: ['#ff7a1a', '#6b4a2b'],
+      DAL: ['#3a7bd5', '#b0b7bc'], DEN: ['#fb7a24', '#1f3f7a'], DET: ['#2d9cdb', '#b0b7bc'], GB: ['#2e9b5b', '#ffb612'],
+      HOU: ['#d6293e', '#3a6ea5'], IND: ['#2e6fd1', '#a5acaf'], JAX: ['#1b9aaa', '#d7a22a'], KC: ['#e31837', '#ffb81c'],
+      LV: ['#a5acaf', '#3a3a3a'], LAC: ['#1b9ce0', '#ffc20e'], LAR: ['#3b6fd1', '#ffd100'], MIA: ['#00a5b5', '#fc4c02'],
+      MIN: ['#7c4fd0', '#ffc62f'], NE: ['#2a5aa8', '#c8102e'], NO: ['#d3bc8d', '#3a3a3a'], NYG: ['#2b5cc0', '#c8102e'],
+      NYJ: ['#1e8f5a', '#e8e8e8'], PHI: ['#1e9a7a', '#a5acaf'], PIT: ['#ffb612', '#3a3a3a'], SF: ['#d1243b', '#b3995d'],
+      SEA: ['#4caf3a', '#2a5aa8'], TB: ['#e03a3e', '#b1babf'], TEN: ['#4b92db', '#c8102e'], WSH: ['#c23a55', '#ffb612']
+    },
+    NBA: {
+      ATL: ['#e03a3e', '#c1d32f'], BOS: ['#007a33', '#ba9653'], BKN: ['#9a9a9a', '#e8e8e8'], CHA: ['#1d8cab', '#1d1160'],
+      CHI: ['#ce1141', '#111111'], CLE: ['#860038', '#fdbb30'], DAL: ['#00538c', '#b8c4ca'], DEN: ['#fec524', '#0e2240'],
+      DET: ['#c8102e', '#1d42ba'], GS: ['#1d428a', '#ffc72c'], HOU: ['#ce1141', '#c4ced4'], IND: ['#fdbb30', '#002d62'],
+      LAC: ['#c8102e', '#1d428a'], LAL: ['#552583', '#fdb927'], MEM: ['#5d76a9', '#f5b112'], MIA: ['#98002e', '#f9a01b'],
+      MIL: ['#00471b', '#eee1c6'], MIN: ['#236192', '#78be20'], NOP: ['#b4975a', '#0c2340'], NY: ['#f58426', '#006bb6'],
+      OKC: ['#007ac1', '#ef3b24'], ORL: ['#0077c0', '#c4ced4'], PHI: ['#006bb6', '#ed174c'], PHX: ['#e56020', '#1d1160'],
+      POR: ['#e03a3e', '#111111'], SAC: ['#5a2d81', '#63727a'], SA: ['#c4ced4', '#3a3a3a'], TOR: ['#ce1141', '#a1a1a4'],
+      UTAH: ['#f9a01b', '#3d6b35'], WAS: ['#e31837', '#002b5c']
+    },
+    NHL: {
+      ANA: ['#f47a38', '#b9975b'], BOS: ['#ffb81c', '#3a3a3a'], BUF: ['#003087', '#ffb81c'], CGY: ['#c8102e', '#f1be48'],
+      CAR: ['#cc0000', '#a2aaad'], CHI: ['#cf0a2c', '#ff671b'], COL: ['#6f263d', '#236192'], CBJ: ['#3a6cc4', '#ce1126'],
+      DAL: ['#006847', '#8f8f8c'], DET: ['#ce1126', '#e8e8e8'], EDM: ['#ff4c00', '#2b5dab'], FLA: ['#c8102e', '#b9975b'],
+      LA: ['#a2aaad', '#3a3a3a'], MIN: ['#1f8a4c', '#a6192e'], MTL: ['#af1e2d', '#192168'], NSH: ['#ffb81c', '#4f758b'],
+      NJ: ['#ce1126', '#3a3a3a'], NYI: ['#f47d30', '#00539b'], NYR: ['#2f6fd6', '#ce1126'], OTT: ['#c52032', '#c2912c'],
+      PHI: ['#f74902', '#3a3a3a'], PIT: ['#fcb514', '#3a3a3a'], SJ: ['#006d75', '#ea7200'], SEA: ['#5fc4d6', '#9aa7b0'],
+      STL: ['#2b5cb8', '#fcb514'], TB: ['#3b6fd1', '#e8e8e8'], TOR: ['#2b6fd6', '#e8e8e8'], UTAH: ['#6cace4', '#e8e8e8'],
+      VAN: ['#00843d', '#2b6fd6'], VGK: ['#b4975a', '#333f48'], WPG: ['#3f6fd1', '#6fa8dc'], WSH: ['#c8102e', '#2b6fd6']
+    }
+  };
   var S = { splits: [], settings: { divergenceThreshold: 15, bookDisagreementThreshold: 15, moneylineLineDiff: 15 },
             sport: 'ALL', day: 'ALL', game: 'ALL', flagsOnly: false, stadiums: {}, wx: {}, all: [] };
 
@@ -50,13 +84,43 @@
     return fetch(url, Object.assign({ signal: ctrl.signal }, opts || {})).then(function (r) { clearTimeout(t); if (!r.ok) throw new Error(url.split('?')[0] + ' → HTTP ' + r.status); return r.json(); });
   }
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return 'hsl(' + h + ',45%,45%)'; }
-  function teamColor(abbr) { return TEAM_COLORS[abbr] || hue(String(abbr)); }
+  function teamPalette(abbr, sport) {
+    var a = String(abbr || '').toUpperCase(), sp = String(sport || '').toUpperCase();
+    if (TEAM_COLORS[sp] && TEAM_COLORS[sp][a]) return TEAM_COLORS[sp][a];
+    var order = ['NFL', 'NBA', 'NHL'];
+    for (var i = 0; i < order.length; i++) if (TEAM_COLORS[order[i]][a]) return TEAM_COLORS[order[i]][a];
+    var h = hue(a); return [h, h];
+  }
+  function teamColor(abbr, sport) { return teamPalette(abbr, sport)[0]; }
+  // CIE76 color difference between two hex colors (NaN-safe for hsl fallbacks -> treated as distinct).
+  function colorDistance(c1, c2) {
+    function lab(hex) {
+      var m = /^#([0-9a-f]{6})$/i.exec(String(hex)); if (!m) return null;
+      var v = [0, 2, 4].map(function (i) { var c = parseInt(m[1].substr(i, 2), 16) / 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); });
+      var X = (0.4124 * v[0] + 0.3576 * v[1] + 0.1805 * v[2]) / 0.95047, Y = 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2], Z = (0.0193 * v[0] + 0.1192 * v[1] + 0.9505 * v[2]) / 1.08883;
+      var f = function (t) { return t > 0.008856 ? Math.pow(t, 1 / 3) : 7.787 * t + 16 / 116; };
+      return [116 * f(Y) - 16, 500 * (f(X) - f(Y)), 200 * (f(Y) - f(Z))];
+    }
+    var a = lab(c1), b = lab(c2); if (!a || !b) return Infinity;
+    return Math.sqrt(Math.pow(a[0] - b[0], 2) + Math.pow(a[1] - b[1], 2) + Math.pow(a[2] - b[2], 2));
+  }
+  var SIMILAR_COLOR_DE = 25;
+  // Spread / puck line / moneyline bars: each side uses its own team's color. If the two primaries
+  // are too similar, swap one side to that team's secondary (never a generic color).
+  function teamPairColors(g) {
+    var pa = teamPalette(g.teams.away, g.sport), ph = teamPalette(g.teams.home, g.sport);
+    var opts = [[pa[0], ph[0]], [pa[0], ph[1]], [pa[1], ph[0]], [pa[1], ph[1]]];
+    for (var i = 0; i < opts.length; i++) if (colorDistance(opts[i][0], opts[i][1]) >= SIMILAR_COLOR_DE) return { away: opts[i][0], home: opts[i][1] };
+    var best = opts[0];
+    opts.forEach(function (o) { if (colorDistance(o[0], o[1]) > colorDistance(best[0], best[1])) best = o; });
+    return { away: best[0], home: best[1] };
+  }
   function logo(abbr, sport, cls) {
     cls = cls || '';
     var sp = String(sport || 'NFL').toLowerCase();
-    var fb = '<span class="ab ' + cls + '" style="background:' + teamColor(abbr) + '">' + esc(abbr) + '</span>';
+    var fb = '<span class="ab ' + cls + '" style="background:' + teamColor(abbr, sport) + '">' + esc(abbr) + '</span>';
     if (['nfl', 'nba', 'nhl'].indexOf(sp) < 0) return fb;
-    return '<img class="lg ' + cls + '" src="https://a.espncdn.com/i/teamlogos/' + sp + '/500/' + esc(String(abbr).toLowerCase()) + '.png" alt="' + esc(abbr) + '" loading="lazy" referrerpolicy="no-referrer" data-fb="' + esc(abbr) + '" data-cls="' + cls + '" data-col="' + esc(teamColor(abbr)) + '">';
+    return '<img class="lg ' + cls + '" src="https://a.espncdn.com/i/teamlogos/' + sp + '/500/' + esc(String(abbr).toLowerCase()) + '.png" alt="' + esc(abbr) + '" loading="lazy" referrerpolicy="no-referrer" data-fb="' + esc(abbr) + '" data-cls="' + cls + '" data-col="' + esc(teamColor(abbr, sport)) + '">';
   }
   document.addEventListener('error', function (e) {
     var t = e.target; if (!t || t.tagName !== 'IMG' || !t.dataset.fb) return;
@@ -195,7 +259,8 @@
   function sideView(g, m, side) {
     if (side === 'over') return { abbr: 'O', label: 'Over', color: 'var(--over)', ou: 'o' };
     if (side === 'under') return { abbr: 'U', label: 'Under', color: 'var(--under)', ou: 'u' };
-    var ab = g.teams[side]; return { abbr: ab, label: ab, color: teamColor(ab), team: true };
+    var ab = g.teams[side], pair = teamPairColors(g);
+    return { abbr: ab, label: ab, color: pair[side], team: true };
   }
   function lineChip(g, m, side, x, ox) {
     var v = sideView(g, m, side), diff = false;
@@ -226,7 +291,7 @@
     var prow = (pa || pb) ? '<div class="gps"><span>' + pa + '</span><span>' + pb + '</span></div>' : '';
     return '<div class="br"><div class="br-n">' + left + '<span class="br-l">' + label + '</span>' + right + '</div>' + bar + prow + '</div>';
   }
-  // Both books use the same bar colors: team colors for spread/moneyline, Over/Under colors for totals.
+  // Both books use the same bar colors: each team's own color for spread/puck line/moneyline, Over/Under colors for totals.
   function barColors(book, v0, v1) {
     return { a: v0.color, b: v1.color };
   }
