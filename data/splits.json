@@ -1,0 +1,3736 @@
+{
+  "version": 3,
+  "updatedAt": "2026-12-08T05:21:00-08:00",
+  "settings": {
+    "divergenceThreshold": 15,
+    "bookDisagreementThreshold": 15,
+    "moneylineLineDiff": 15
+  },
+  "notes": "Latest boards are VSIN Pro (source: VSIN, timeSource: vsin, capturedAt = board read time in PT). Older Circa/DraftKings screenshot records (timeSource: upload) are kept as history; the UI shows the latest capture per game+book. Total rows: top = Over, bottom = Under. \"moved\" = ▲/▼ in the source. Values are stored exactly as read; 0/100 and 50/50 Circa markets may be low-volume.",
+  "records": [
+    {
+      "sport": "NBA",
+      "game": "BOS @ ATL",
+      "away": "BOS",
+      "home": "ATL",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -5.5,
+            "bets": 14,
+            "handle": 63
+          },
+          "home": {
+            "line": 5.5,
+            "bets": 86,
+            "handle": 37
+          }
+        },
+        "total": {
+          "over": {
+            "line": 217,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 217,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -200,
+            "bets": 75,
+            "handle": 100
+          },
+          "home": {
+            "line": 175,
+            "bets": 25,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "BOS @ ATL",
+      "away": "BOS",
+      "home": "ATL",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -5.5,
+            "bets": 55,
+            "handle": 31
+          },
+          "home": {
+            "line": 5.5,
+            "bets": 45,
+            "handle": 69
+          }
+        },
+        "total": {
+          "over": {
+            "line": 216.5,
+            "bets": 75,
+            "handle": 83
+          },
+          "under": {
+            "line": 216.5,
+            "bets": 25,
+            "handle": 17
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -205,
+            "bets": 73,
+            "handle": 75
+          },
+          "home": {
+            "line": 171,
+            "bets": 27,
+            "handle": 25
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "ANA @ OTT",
+      "away": "ANA",
+      "home": "OTT",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 160,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -180,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "ANA @ OTT",
+      "away": "ANA",
+      "home": "OTT",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 38,
+            "handle": 4
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 62,
+            "handle": 96
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 42,
+            "handle": 41,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 58,
+            "handle": 59,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 160,
+            "bets": 16,
+            "handle": 3
+          },
+          "home": {
+            "line": -192,
+            "bets": 84,
+            "handle": 97
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "BOS @ FLA",
+      "away": "BOS",
+      "home": "FLA",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 131,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -150,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "BOS @ FLA",
+      "away": "BOS",
+      "home": "FLA",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 64,
+            "handle": 9
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 36,
+            "handle": 91
+          }
+        },
+        "total": {
+          "over": {
+            "line": 5.5,
+            "bets": 66,
+            "handle": 93,
+            "moved": {
+              "handle": "up"
+            }
+          },
+          "under": {
+            "line": 5.5,
+            "bets": 34,
+            "handle": 7,
+            "moved": {
+              "handle": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 130,
+            "bets": 30,
+            "handle": 31,
+            "moved": {
+              "handle": "down",
+              "bets": "up"
+            }
+          },
+          "home": {
+            "line": -155,
+            "bets": 70,
+            "handle": 69,
+            "moved": {
+              "handle": "up",
+              "bets": "down"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "NYR @ CAR",
+      "away": "NYR",
+      "home": "CAR",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 285,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -335,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "NYR @ CAR",
+      "away": "NYR",
+      "home": "CAR",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 21,
+            "handle": 2
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 79,
+            "handle": 98
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 34,
+            "handle": 56,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 66,
+            "handle": 44,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 270,
+            "bets": 11,
+            "handle": 3
+          },
+          "home": {
+            "line": -340,
+            "bets": 89,
+            "handle": 97
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "PHI @ WPG",
+      "away": "PHI",
+      "home": "WPG",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": 6,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 118,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -136,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "PHI @ WPG",
+      "away": "PHI",
+      "home": "WPG",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 62,
+            "handle": 4
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 38,
+            "handle": 96
+          }
+        },
+        "total": {
+          "over": {
+            "line": 5.5,
+            "bets": 54,
+            "handle": 24,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 5.5,
+            "bets": 46,
+            "handle": 76,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 114,
+            "bets": 20,
+            "handle": 5
+          },
+          "home": {
+            "line": -135,
+            "bets": 80,
+            "handle": 95
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "VGK @ MTL",
+      "away": "VGK",
+      "home": "MTL",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 6,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -113,
+            "bets": 67,
+            "handle": 100
+          },
+          "home": {
+            "line": -105,
+            "bets": 33,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "VGK @ MTL",
+      "away": "VGK",
+      "home": "MTL",
+      "gameTime": "2026-12-08T16:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 49,
+            "handle": 51
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 51,
+            "handle": 49
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 30,
+            "handle": 52,
+            "moved": {
+              "handle": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 70,
+            "handle": 48,
+            "moved": {
+              "handle": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -112,
+            "bets": 57,
+            "handle": 55
+          },
+          "home": {
+            "line": -108,
+            "bets": 43,
+            "handle": 45
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "CHI @ PIT",
+      "away": "CHI",
+      "home": "PIT",
+      "gameTime": "2026-12-08T16:30:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 183,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -207,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "CHI @ PIT",
+      "away": "CHI",
+      "home": "PIT",
+      "gameTime": "2026-12-08T16:30:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 54,
+            "handle": 59
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 46,
+            "handle": 41
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 43,
+            "handle": 52,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 57,
+            "handle": 48,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 180,
+            "bets": 18,
+            "handle": 24,
+            "moved": {
+              "handle": "down"
+            }
+          },
+          "home": {
+            "line": -218,
+            "bets": 82,
+            "handle": 76,
+            "moved": {
+              "handle": "up"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "COL @ STL",
+      "away": "COL",
+      "home": "STL",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -111,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -107,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "COL @ STL",
+      "away": "COL",
+      "home": "STL",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 37,
+            "handle": 97
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 63,
+            "handle": 3
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 29,
+            "handle": 30,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 71,
+            "handle": 70,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -115,
+            "bets": 80,
+            "handle": 50
+          },
+          "home": {
+            "line": -105,
+            "bets": 20,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "EDM @ MIN",
+      "away": "EDM",
+      "home": "MIN",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 140,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -159,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "EDM @ MIN",
+      "away": "EDM",
+      "home": "MIN",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 75,
+            "handle": 97
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 25,
+            "handle": 3
+          }
+        },
+        "total": {
+          "over": {
+            "line": 5.5,
+            "bets": 81,
+            "handle": 99,
+            "moved": {
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 5.5,
+            "bets": 19,
+            "handle": 1,
+            "moved": {
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 136,
+            "bets": 38,
+            "handle": 37
+          },
+          "home": {
+            "line": -162,
+            "bets": 62,
+            "handle": 63
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "NSH @ CGY",
+      "away": "NSH",
+      "home": "CGY",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -145,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 127,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "NSH @ CGY",
+      "away": "NSH",
+      "home": "CGY",
+      "gameTime": "2026-12-08T17:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 97
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 3
+          }
+        },
+        "total": {
+          "over": {
+            "line": 5.5,
+            "bets": 80,
+            "handle": 75,
+            "moved": {
+              "handle": "up",
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 5.5,
+            "bets": 20,
+            "handle": 25,
+            "moved": {
+              "handle": "down",
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -148,
+            "bets": 85,
+            "handle": 77
+          },
+          "home": {
+            "line": 124,
+            "bets": 15,
+            "handle": 23
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "SA @ MEM",
+      "away": "SA",
+      "home": "MEM",
+      "gameTime": "2026-12-08T18:30:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -8.5,
+            "bets": 29,
+            "handle": 9
+          },
+          "home": {
+            "line": 8.5,
+            "bets": 71,
+            "handle": 91
+          }
+        },
+        "total": {
+          "over": {
+            "line": 219.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 219.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -350,
+            "bets": 60,
+            "handle": 83
+          },
+          "home": {
+            "line": 290,
+            "bets": 40,
+            "handle": 17
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "SA @ MEM",
+      "away": "SA",
+      "home": "MEM",
+      "gameTime": "2026-12-08T18:30:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -8.5,
+            "bets": 55,
+            "handle": 54
+          },
+          "home": {
+            "line": 8.5,
+            "bets": 45,
+            "handle": 46
+          }
+        },
+        "total": {
+          "over": {
+            "line": 219.5,
+            "bets": 67,
+            "handle": 70
+          },
+          "under": {
+            "line": 219.5,
+            "bets": 33,
+            "handle": 30
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -354,
+            "bets": 89,
+            "handle": 81
+          },
+          "home": {
+            "line": 283,
+            "bets": 11,
+            "handle": 19
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "SEA @ SJ",
+      "away": "SEA",
+      "home": "SJ",
+      "gameTime": "2026-12-08T19:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 116,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -134,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "SEA @ SJ",
+      "away": "SEA",
+      "home": "SJ",
+      "gameTime": "2026-12-08T19:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 87,
+            "handle": 87
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 13,
+            "handle": 13
+          }
+        },
+        "total": {
+          "over": {
+            "line": 6.5,
+            "bets": 46,
+            "handle": 96,
+            "moved": {
+              "bets": "up"
+            }
+          },
+          "under": {
+            "line": 6.5,
+            "bets": 54,
+            "handle": 4,
+            "moved": {
+              "bets": "down"
+            }
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 114,
+            "bets": 49,
+            "handle": 67,
+            "moved": {
+              "bets": "up"
+            }
+          },
+          "home": {
+            "line": -135,
+            "bets": 51,
+            "handle": 33,
+            "moved": {
+              "bets": "down"
+            }
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "MIN @ NE",
+      "away": "MIN",
+      "home": "NE",
+      "gameTime": "2026-12-10T17:15:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -5.5,
+            "bets": 50,
+            "handle": 1
+          },
+          "home": {
+            "line": 5.5,
+            "bets": 50,
+            "handle": 99
+          }
+        },
+        "total": {
+          "over": {
+            "line": 39.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 39.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -235,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": 200,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "MIN @ NE",
+      "away": "MIN",
+      "home": "NE",
+      "gameTime": "2026-12-10T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -5.5,
+            "bets": 64,
+            "handle": 82
+          },
+          "home": {
+            "line": 5.5,
+            "bets": 36,
+            "handle": 18
+          }
+        },
+        "total": {
+          "over": {
+            "line": 39.5,
+            "bets": 77,
+            "handle": 91
+          },
+          "under": {
+            "line": 39.5,
+            "bets": 23,
+            "handle": 9
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -241,
+            "bets": 73,
+            "handle": 44
+          },
+          "home": {
+            "line": 200,
+            "bets": 27,
+            "handle": 56
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "ATL @ CLE",
+      "away": "ATL",
+      "home": "CLE",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 4.5,
+            "bets": 33,
+            "handle": 11
+          },
+          "home": {
+            "line": -4.5,
+            "bets": 67,
+            "handle": 89
+          }
+        },
+        "total": {
+          "over": {
+            "line": 37,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": 37,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 190,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -220,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "ATL @ CLE",
+      "away": "ATL",
+      "home": "CLE",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 4.5,
+            "bets": 24,
+            "handle": 53
+          },
+          "home": {
+            "line": -4.5,
+            "bets": 76,
+            "handle": 47
+          }
+        },
+        "total": {
+          "over": {
+            "line": 36.5,
+            "bets": 79,
+            "handle": 53
+          },
+          "under": {
+            "line": 36.5,
+            "bets": 21,
+            "handle": 47
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 182,
+            "bets": 14,
+            "handle": 3
+          },
+          "home": {
+            "line": -219,
+            "bets": 86,
+            "handle": 97
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "CHI @ MIA",
+      "away": "CHI",
+      "home": "MIA",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -17,
+            "bets": 50,
+            "handle": 1
+          },
+          "home": {
+            "line": 17,
+            "bets": 50,
+            "handle": 99
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43,
+            "bets": 50,
+            "handle": 58
+          },
+          "under": {
+            "line": 43,
+            "bets": 50,
+            "handle": 42
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -1950,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": 1100,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "CHI @ MIA",
+      "away": "CHI",
+      "home": "MIA",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -16.5,
+            "bets": 75,
+            "handle": 93
+          },
+          "home": {
+            "line": 16.5,
+            "bets": 25,
+            "handle": 7
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43.5,
+            "bets": 84,
+            "handle": 76
+          },
+          "under": {
+            "line": 43.5,
+            "bets": 16,
+            "handle": 24
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -1740,
+            "bets": 95,
+            "handle": 97
+          },
+          "home": {
+            "line": 960,
+            "bets": 5,
+            "handle": 3
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "DEN @ NYJ",
+      "away": "DEN",
+      "home": "NYJ",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -3,
+            "bets": 50,
+            "handle": 13
+          },
+          "home": {
+            "line": 3,
+            "bets": 50,
+            "handle": 87
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43,
+            "bets": 50,
+            "handle": 100
+          },
+          "under": {
+            "line": 43,
+            "bets": 50,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -155,
+            "bets": 50,
+            "handle": 1
+          },
+          "home": {
+            "line": 135,
+            "bets": 50,
+            "handle": 99
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "DEN @ NYJ",
+      "away": "DEN",
+      "home": "NYJ",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -3,
+            "bets": 71,
+            "handle": 49
+          },
+          "home": {
+            "line": 3,
+            "bets": 29,
+            "handle": 51
+          }
+        },
+        "total": {
+          "over": {
+            "line": 42.5,
+            "bets": 65,
+            "handle": 78
+          },
+          "under": {
+            "line": 42.5,
+            "bets": 35,
+            "handle": 22
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -177,
+            "bets": 84,
+            "handle": 61
+          },
+          "home": {
+            "line": 149,
+            "bets": 16,
+            "handle": 39
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "HOU @ WSH",
+      "away": "HOU",
+      "home": "WSH",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 50,
+            "handle": 25
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 50,
+            "handle": 75
+          }
+        },
+        "total": {
+          "over": {
+            "line": 45,
+            "bets": 50,
+            "handle": 69
+          },
+          "under": {
+            "line": 45,
+            "bets": 50,
+            "handle": 31
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -140,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 120,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "HOU @ WSH",
+      "away": "HOU",
+      "home": "WSH",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 66,
+            "handle": 31
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 34,
+            "handle": 69
+          }
+        },
+        "total": {
+          "over": {
+            "line": 44.5,
+            "bets": 54,
+            "handle": 75
+          },
+          "under": {
+            "line": 44.5,
+            "bets": 46,
+            "handle": 25
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -145,
+            "bets": 73,
+            "handle": 54
+          },
+          "home": {
+            "line": 122,
+            "bets": 27,
+            "handle": 46
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "IND @ PHI",
+      "away": "IND",
+      "home": "PHI",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 3,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -3,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 41,
+            "bets": 25,
+            "handle": 3
+          },
+          "under": {
+            "line": 41,
+            "bets": 75,
+            "handle": 97
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 135,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -155,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "IND @ PHI",
+      "away": "IND",
+      "home": "PHI",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 3,
+            "bets": 32,
+            "handle": 45
+          },
+          "home": {
+            "line": -3,
+            "bets": 68,
+            "handle": 55
+          }
+        },
+        "total": {
+          "over": {
+            "line": 41.5,
+            "bets": 86,
+            "handle": 96
+          },
+          "under": {
+            "line": 41.5,
+            "bets": 14,
+            "handle": 4
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 132,
+            "bets": 16,
+            "handle": 28
+          },
+          "home": {
+            "line": -157,
+            "bets": 84,
+            "handle": 72
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "KC @ CIN",
+      "away": "KC",
+      "home": "CIN",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 71,
+            "handle": 97
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 29,
+            "handle": 3
+          }
+        },
+        "total": {
+          "over": {
+            "line": 48,
+            "bets": 50,
+            "handle": 99
+          },
+          "under": {
+            "line": 48,
+            "bets": 50,
+            "handle": 1
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -145,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 125,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "KC @ CIN",
+      "away": "KC",
+      "home": "CIN",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -3,
+            "bets": 76,
+            "handle": 77,
+            "moved": {
+              "handle": "down"
+            }
+          },
+          "home": {
+            "line": 3,
+            "bets": 24,
+            "handle": 23,
+            "moved": {
+              "handle": "up"
+            }
+          }
+        },
+        "total": {
+          "over": {
+            "line": 47.5,
+            "bets": 61,
+            "handle": 6
+          },
+          "under": {
+            "line": 47.5,
+            "bets": 39,
+            "handle": 94
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -142,
+            "bets": 70,
+            "handle": 73
+          },
+          "home": {
+            "line": 120,
+            "bets": 30,
+            "handle": 27
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NO @ CAR",
+      "away": "NO",
+      "home": "CAR",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 5.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -5.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 46,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 46,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 210,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -245,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NO @ CAR",
+      "away": "NO",
+      "home": "CAR",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 5.5,
+            "bets": 29,
+            "handle": 30
+          },
+          "home": {
+            "line": -5.5,
+            "bets": 71,
+            "handle": 70
+          }
+        },
+        "total": {
+          "over": {
+            "line": 45.5,
+            "bets": 69,
+            "handle": 59
+          },
+          "under": {
+            "line": 45.5,
+            "bets": 31,
+            "handle": 41
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 206,
+            "bets": 8,
+            "handle": 6
+          },
+          "home": {
+            "line": -250,
+            "bets": 92,
+            "handle": 94
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "TB @ BAL",
+      "away": "TB",
+      "home": "BAL",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 2.5,
+            "bets": 50,
+            "handle": 10
+          },
+          "home": {
+            "line": -2.5,
+            "bets": 50,
+            "handle": 90
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 43.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 115,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -135,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "TB @ BAL",
+      "away": "TB",
+      "home": "BAL",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 2.5,
+            "bets": 57,
+            "handle": 29
+          },
+          "home": {
+            "line": -2.5,
+            "bets": 43,
+            "handle": 71
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43.5,
+            "bets": 55,
+            "handle": 33
+          },
+          "under": {
+            "line": 43.5,
+            "bets": 45,
+            "handle": 67
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 112,
+            "bets": 50,
+            "handle": 40
+          },
+          "home": {
+            "line": -133,
+            "bets": 50,
+            "handle": 60
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "TEN @ DET",
+      "away": "TEN",
+      "home": "DET",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 8.5,
+            "bets": 40,
+            "handle": 95
+          },
+          "home": {
+            "line": -8.5,
+            "bets": 60,
+            "handle": 5
+          }
+        },
+        "total": {
+          "over": {
+            "line": 55,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": 55,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 350,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -435,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "TEN @ DET",
+      "away": "TEN",
+      "home": "DET",
+      "gameTime": "2026-12-13T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 8.5,
+            "bets": 33,
+            "handle": 18
+          },
+          "home": {
+            "line": -8.5,
+            "bets": 67,
+            "handle": 82
+          }
+        },
+        "total": {
+          "over": {
+            "line": 54.5,
+            "bets": 46,
+            "handle": 84
+          },
+          "under": {
+            "line": 54.5,
+            "bets": 54,
+            "handle": 16
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 371,
+            "bets": 5,
+            "handle": 12
+          },
+          "home": {
+            "line": -481,
+            "bets": 95,
+            "handle": 88
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "LAC @ LV",
+      "away": "LAC",
+      "home": "LV",
+      "gameTime": "2026-12-13T13:05:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 3,
+            "bets": 6,
+            "handle": 73
+          },
+          "home": {
+            "line": -3,
+            "bets": 94,
+            "handle": 27
+          }
+        },
+        "total": {
+          "over": {
+            "line": 44,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 44,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 150,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -170,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "LAC @ LV",
+      "away": "LAC",
+      "home": "LV",
+      "gameTime": "2026-12-13T13:05:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 3.5,
+            "bets": 22,
+            "handle": 19
+          },
+          "home": {
+            "line": -3.5,
+            "bets": 78,
+            "handle": 81
+          }
+        },
+        "total": {
+          "over": {
+            "line": 43.5,
+            "bets": 72,
+            "handle": 98
+          },
+          "under": {
+            "line": 43.5,
+            "bets": 28,
+            "handle": 2
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 151,
+            "bets": 7,
+            "handle": 6
+          },
+          "home": {
+            "line": -180,
+            "bets": 93,
+            "handle": 94
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "LAR @ SF",
+      "away": "LAR",
+      "home": "SF",
+      "gameTime": "2026-12-13T13:25:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 6,
+            "bets": 14,
+            "handle": 1
+          },
+          "home": {
+            "line": -6,
+            "bets": 86,
+            "handle": 99
+          }
+        },
+        "total": {
+          "over": {
+            "line": 46.5,
+            "bets": 50,
+            "handle": 0
+          },
+          "under": {
+            "line": 46.5,
+            "bets": 50,
+            "handle": 100
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 220,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -260,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "LAR @ SF",
+      "away": "LAR",
+      "home": "SF",
+      "gameTime": "2026-12-13T13:25:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 5.5,
+            "bets": 27,
+            "handle": 16
+          },
+          "home": {
+            "line": -5.5,
+            "bets": 73,
+            "handle": 84
+          }
+        },
+        "total": {
+          "over": {
+            "line": 46.5,
+            "bets": 78,
+            "handle": 81
+          },
+          "under": {
+            "line": 46.5,
+            "bets": 22,
+            "handle": 19
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 210,
+            "bets": 10,
+            "handle": 8
+          },
+          "home": {
+            "line": -254,
+            "bets": 90,
+            "handle": 92
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NYG @ SEA",
+      "away": "NYG",
+      "home": "SEA",
+      "gameTime": "2026-12-13T13:25:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 6.5,
+            "bets": 67,
+            "handle": 75
+          },
+          "home": {
+            "line": -6.5,
+            "bets": 33,
+            "handle": 25
+          }
+        },
+        "total": {
+          "over": {
+            "line": 40.5,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 40.5,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 250,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -300,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NYG @ SEA",
+      "away": "NYG",
+      "home": "SEA",
+      "gameTime": "2026-12-13T13:25:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 7,
+            "bets": 71,
+            "handle": 88
+          },
+          "home": {
+            "line": -7,
+            "bets": 29,
+            "handle": 12
+          }
+        },
+        "total": {
+          "over": {
+            "line": 40.5,
+            "bets": 81,
+            "handle": 24
+          },
+          "under": {
+            "line": 40.5,
+            "bets": 19,
+            "handle": 76
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 276,
+            "bets": 30,
+            "handle": 71
+          },
+          "home": {
+            "line": -343,
+            "bets": 70,
+            "handle": 29
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "BUF @ GB",
+      "away": "BUF",
+      "home": "GB",
+      "gameTime": "2026-12-13T17:20:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 60,
+            "handle": 91
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 40,
+            "handle": 9
+          }
+        },
+        "total": {
+          "over": {
+            "line": 50,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 50,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -145,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 125,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "BUF @ GB",
+      "away": "BUF",
+      "home": "GB",
+      "gameTime": "2026-12-13T17:20:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 78,
+            "handle": 84
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 22,
+            "handle": 16
+          }
+        },
+        "total": {
+          "over": {
+            "line": 49.5,
+            "bets": 79,
+            "handle": 96
+          },
+          "under": {
+            "line": 49.5,
+            "bets": 21,
+            "handle": 4
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -148,
+            "bets": 71,
+            "handle": 46
+          },
+          "home": {
+            "line": 125,
+            "bets": 29,
+            "handle": 54
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "PIT @ JAX",
+      "away": "PIT",
+      "home": "JAX",
+      "gameTime": "2026-12-14T17:15:00-08:00",
+      "book": "Circa",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 6.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -6.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 41,
+            "bets": 50,
+            "handle": 50
+          },
+          "under": {
+            "line": 41,
+            "bets": 50,
+            "handle": 50
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 235,
+            "bets": 50,
+            "handle": 50
+          },
+          "home": {
+            "line": -280,
+            "bets": 50,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "PIT @ JAX",
+      "away": "PIT",
+      "home": "JAX",
+      "gameTime": "2026-12-14T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 6.5,
+            "bets": 49,
+            "handle": 25
+          },
+          "home": {
+            "line": -6.5,
+            "bets": 51,
+            "handle": 75
+          }
+        },
+        "total": {
+          "over": {
+            "line": 40.5,
+            "bets": 46,
+            "handle": 12
+          },
+          "under": {
+            "line": 40.5,
+            "bets": 54,
+            "handle": 88
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 226,
+            "bets": 11,
+            "handle": 23
+          },
+          "home": {
+            "line": -276,
+            "bets": 89,
+            "handle": 77
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "SF @ LAC",
+      "away": "SF",
+      "home": "LAC",
+      "gameTime": "2026-12-17T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 120,
+            "bets": 86,
+            "handle": 99
+          },
+          "home": {
+            "line": -142,
+            "bets": 14,
+            "handle": 1
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "SEA @ PHI",
+      "away": "SEA",
+      "home": "PHI",
+      "gameTime": "2026-12-19T14:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 105,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -125,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "BAL @ PIT",
+      "away": "BAL",
+      "home": "PIT",
+      "gameTime": "2026-12-20T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 46.5,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": 46.5,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -148,
+            "bets": 71,
+            "handle": 50
+          },
+          "home": {
+            "line": 124,
+            "bets": 29,
+            "handle": 50
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NO @ TB",
+      "away": "NO",
+      "home": "TB",
+      "gameTime": "2026-12-20T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 164,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -198,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NYJ @ ARI",
+      "away": "NYJ",
+      "home": "ARI",
+      "gameTime": "2026-12-20T13:05:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -110,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -110,
+            "bets": 100,
+            "handle": 100
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "DAL @ LAR",
+      "away": "DAL",
+      "home": "LAR",
+      "gameTime": "2026-12-20T13:25:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 200,
+            "bets": 53,
+            "handle": 34
+          },
+          "home": {
+            "line": -245,
+            "bets": 47,
+            "handle": 66
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "DEN @ LV",
+      "away": "DEN",
+      "home": "LV",
+      "gameTime": "2026-12-20T13:25:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -205,
+            "bets": 80,
+            "handle": 2
+          },
+          "home": {
+            "line": 170,
+            "bets": 20,
+            "handle": 98
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "NE @ KC",
+      "away": "NE",
+      "home": "KC",
+      "gameTime": "2026-12-21T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 2.5,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": -2.5,
+            "bets": 100,
+            "handle": 100
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 120,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -142,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "HOU @ PHI",
+      "away": "HOU",
+      "home": "PHI",
+      "gameTime": "2026-12-24T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 2.5,
+            "bets": 64,
+            "handle": 2
+          },
+          "home": {
+            "line": -2.5,
+            "bets": 36,
+            "handle": 98
+          }
+        },
+        "total": {
+          "over": {
+            "line": 37.5,
+            "bets": 50,
+            "handle": 33
+          },
+          "under": {
+            "line": 37.5,
+            "bets": 50,
+            "handle": 67
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 114,
+            "bets": 53,
+            "handle": 80
+          },
+          "home": {
+            "line": -135,
+            "bets": 48,
+            "handle": 20
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "SA @ NY",
+      "away": "SA",
+      "home": "NY",
+      "gameTime": "2026-12-25T09:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 44,
+            "handle": 24
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 56,
+            "handle": 76
+          }
+        },
+        "total": {
+          "over": {
+            "line": 228.5,
+            "bets": 51,
+            "handle": 25
+          },
+          "under": {
+            "line": 228.5,
+            "bets": 49,
+            "handle": 75
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -114,
+            "bets": 41,
+            "handle": 47
+          },
+          "home": {
+            "line": -104,
+            "bets": 59,
+            "handle": 53
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "GB @ CHI",
+      "away": "GB",
+      "home": "CHI",
+      "gameTime": "2026-12-25T10:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 52,
+            "handle": 92
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 48,
+            "handle": 8
+          }
+        },
+        "total": {
+          "over": {
+            "line": 47.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 47.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -102,
+            "bets": 40,
+            "handle": 67
+          },
+          "home": {
+            "line": -118,
+            "bets": 60,
+            "handle": 33
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "MIA @ BOS",
+      "away": "MIA",
+      "home": "BOS",
+      "gameTime": "2026-12-25T11:30:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 5.5,
+            "bets": 45,
+            "handle": 7
+          },
+          "home": {
+            "line": -5.5,
+            "bets": 55,
+            "handle": 93
+          }
+        },
+        "total": {
+          "over": {
+            "line": 230.5,
+            "bets": 52,
+            "handle": 47
+          },
+          "under": {
+            "line": 230.5,
+            "bets": 48,
+            "handle": 53
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 177,
+            "bets": 29,
+            "handle": 14
+          },
+          "home": {
+            "line": -212,
+            "bets": 71,
+            "handle": 86
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "BUF @ DEN",
+      "away": "BUF",
+      "home": "DEN",
+      "gameTime": "2026-12-25T13:30:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -1.5,
+            "bets": 78,
+            "handle": 100
+          },
+          "home": {
+            "line": 1.5,
+            "bets": 22,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 46.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 46.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -130,
+            "bets": 65,
+            "handle": 46
+          },
+          "home": {
+            "line": 110,
+            "bets": 35,
+            "handle": 54
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "PHI @ LAL",
+      "away": "PHI",
+      "home": "LAL",
+      "gameTime": "2026-12-25T14:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 70,
+            "handle": 58
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 30,
+            "handle": 42
+          }
+        },
+        "total": {
+          "over": {
+            "line": 237.5,
+            "bets": 49,
+            "handle": 76
+          },
+          "under": {
+            "line": 237.5,
+            "bets": 51,
+            "handle": 24
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -104,
+            "bets": 74,
+            "handle": 86
+          },
+          "home": {
+            "line": -114,
+            "bets": 26,
+            "handle": 14
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "OKC @ MIN",
+      "away": "OKC",
+      "home": "MIN",
+      "gameTime": "2026-12-25T17:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -3.5,
+            "bets": 55,
+            "handle": 32
+          },
+          "home": {
+            "line": 3.5,
+            "bets": 45,
+            "handle": 68
+          }
+        },
+        "total": {
+          "over": {
+            "line": 234.5,
+            "bets": 63,
+            "handle": 86
+          },
+          "under": {
+            "line": 234.5,
+            "bets": 38,
+            "handle": 14
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -156,
+            "bets": 65,
+            "handle": 46
+          },
+          "home": {
+            "line": 131,
+            "bets": 35,
+            "handle": 54
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "LAR @ SEA",
+      "away": "LAR",
+      "home": "SEA",
+      "gameTime": "2026-12-25T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": 1.5,
+            "bets": 64,
+            "handle": 95
+          },
+          "home": {
+            "line": -1.5,
+            "bets": 36,
+            "handle": 5
+          }
+        },
+        "total": {
+          "over": {
+            "line": 47.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 47.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 110,
+            "bets": 90,
+            "handle": 88
+          },
+          "home": {
+            "line": -130,
+            "bets": 10,
+            "handle": 12
+          }
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "game": "DEN @ GS",
+      "away": "DEN",
+      "home": "GS",
+      "gameTime": "2026-12-25T19:30:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": -2.5,
+            "bets": 66,
+            "handle": 77
+          },
+          "home": {
+            "line": 2.5,
+            "bets": 34,
+            "handle": 23
+          }
+        },
+        "total": {
+          "over": {
+            "line": 235.5,
+            "bets": 44,
+            "handle": 25
+          },
+          "under": {
+            "line": 235.5,
+            "bets": 56,
+            "handle": 75
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": -136,
+            "bets": 67,
+            "handle": 29
+          },
+          "home": {
+            "line": 115,
+            "bets": 33,
+            "handle": 71
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "WSH @ MIN",
+      "away": "WSH",
+      "home": "MIN",
+      "gameTime": "2026-12-26T21:00:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 114,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -135,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "TEN @ LV",
+      "away": "TEN",
+      "home": "LV",
+      "gameTime": "2026-12-27T13:05:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "under": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 102,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -122,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    },
+    {
+      "sport": "NFL",
+      "game": "BAL @ CIN",
+      "away": "BAL",
+      "home": "CIN",
+      "gameTime": "2026-12-31T17:15:00-08:00",
+      "book": "DraftKings",
+      "capturedAt": "2026-12-08T05:21:00-08:00",
+      "timeSource": "vsin",
+      "source": "VSIN",
+      "markets": {
+        "spread": {
+          "away": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          },
+          "home": {
+            "line": null,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "total": {
+          "over": {
+            "line": 51.5,
+            "bets": 100,
+            "handle": 100
+          },
+          "under": {
+            "line": 51.5,
+            "bets": 0,
+            "handle": 0
+          }
+        },
+        "moneyline": {
+          "away": {
+            "line": 114,
+            "bets": 100,
+            "handle": 100
+          },
+          "home": {
+            "line": -135,
+            "bets": 0,
+            "handle": 0
+          }
+        }
+      }
+    }
+  ]
+}

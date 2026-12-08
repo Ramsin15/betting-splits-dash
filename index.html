@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070a12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Betting Splits</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){try{var v=localStorage.getItem('splits-text-size');if(v==='1'||v==='2')document.documentElement.setAttribute('data-ts',v);var l=localStorage.getItem('splits-card-layout');if(l==='v'||l==='h')document.documentElement.setAttribute('data-layout',l);}catch(e){}})();
+</script>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><img class="mark" src="favicon.svg" width="22" height="22" alt="" aria-hidden="true"><h1>Splits</h1></div>
+    <div class="top-actions">
+      <div class="lay-ctl" id="layCtl" role="group" aria-label="Chart layout">
+        <button type="button" data-lay="h" title="Horizontal bars, Circa beside DraftKings">Horizontal</button>
+        <button type="button" data-lay="v" title="Vertical charts, Circa above DraftKings">Vertical</button>
+      </div>
+      <div class="ts-ctl" id="tsCtl" role="group" aria-label="Text size">
+        <button type="button" data-ts="0" title="Default text size">A</button>
+        <button type="button" data-ts="1" title="Large text">A+</button>
+        <button type="button" data-ts="2" title="Extra-large text, for a TV or a screen across the room">A++</button>
+      </div>
+      <span class="stamp" id="dataStamp">loading…</span>
+    </div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <a href="#splits" class="tab active" data-tab="splits"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Splits</span></a>
+  <a href="#weather" class="tab" data-tab="weather"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 8.5a4.5 4.5 0 0 1 0 9.5z"/></svg><span>Weather</span></a>
+  <a href="#stadiums" class="tab" data-tab="stadiums"><svg viewBox="0 0 24 24"><path d="M3 17c0-3 4-5 9-5s9 2 9 5-4 4-9 4-9-1-9-4zm3-2V8c0-2 3-4 6-4s6 2 6 4v7"/></svg><span>Stadiums</span></a>
+  <a href="#about" class="tab" data-tab="about"><svg viewBox="0 0 24 24"><path d="M12 11v6m0-10v.01M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/></svg><span>Info</span></a>
+</nav>
+
+<main>
+  <section id="splits" class="panel">
+    <div class="fbar" id="fbar">
+      <div class="frow1">
+        <div class="seg-ctl" id="sportChips" role="group" aria-label="Sport"></div>
+        <button type="button" class="pill-toggle" id="flagsOnly" aria-pressed="false">⚑ Flagged</button>
+      </div>
+      <div class="frow2">
+        <label><span>Day</span><select id="daySel"></select></label>
+        <label><span>Game</span><select id="gameSel"></select></label>
+      </div>
+    </div>
+    <div id="strip"></div>
+    <div id="cards"></div>
+  </section>
+
+  <section id="weather" class="panel" hidden>
+    <div class="row-between">
+      <div><h2>NFL weather at kickoff</h2><p class="muted small" id="wxMeta">Loading schedule…</p></div>
+      <button id="wxRefresh" class="btn" type="button">Refresh</button>
+    </div>
+    <div id="wxList"></div>
+    <p class="muted small foot">Schedule: ESPN public scoreboard API. Forecast: Open-Meteo (hourly, nearest hour to kickoff). Fetched live in your browser each time you open or refresh this tab — no redeploy needed. Domes show “indoor”; retractable-roof stadiums show the outdoor forecast for reference since the roof call is made on game day.</p>
+  </section>
+
+  <section id="stadiums" class="panel" hidden>
+    <h2>NFL stadiums (32 teams)</h2>
+    <div id="stadiumList"></div>
+  </section>
+
+  <section id="about" class="panel" hidden>
+    <h2>How this works</h2>
+    <div id="aboutBody" class="prose"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

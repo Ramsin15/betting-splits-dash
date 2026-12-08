@@ -1,0 +1,32 @@
+# Raw VSIN captures and dumps (not for a public repo)
+vsin-text/
+/raw-*/
+/vsin-raw-*
+
+# Deploy packs and upload payloads
+/pack-*
+/upload-*
+
+# Receiver / scratch servers and logs
+/recv-*
+/srv.*
+*.log
+*.err
+
+# Backups
+*.bak*
+*.bak
+
+# One-off / temp scripts
+check-1716*
+diff-records-0017*
+games-diff*
+newflags-tmp*
+scripts/source/
+/--help
+
+# Local env / credentials
+.env
+.env.*
+.vercel/
+node_modules/

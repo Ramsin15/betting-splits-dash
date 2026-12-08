@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="Splits">
+  <!-- Dark rounded tile + thick 62/38 donut gauge (green money vs violet tickets). No text. -->
+  <rect width="32" height="32" rx="10" fill="#0b0f1a"/>
+  <path d="M18.472 6.775 A9.55 9.55 0 1 1 12.578 24.916" stroke="#2ee59d" stroke-width="7.5" stroke-linecap="butt"/>
+  <path d="M8.578 22.010 A9.55 9.55 0 0 1 13.528 6.775" stroke="#9b7bff" stroke-width="7.5" stroke-linecap="butt"/>
+  <!-- Bright notch in the 62% gap, not sitting on an arc end -->
+  <circle cx="10.387" cy="23.726" r="1.85" fill="#f4fff9"/>
+</svg>
